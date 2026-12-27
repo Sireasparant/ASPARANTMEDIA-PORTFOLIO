@@ -1,0 +1,2614 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Utogbo Timothy — Brand Manager, Media Head &amp; Creative Strategist</title>
+  <meta name="description" content="Portfolio of Utogbo Timothy — Social Media Manager, Brand Manager, Multimedia Content Creator, Videographer &amp; Video Editor, and Digital Media Strategist." />
+  <meta name="theme-color" content="#0a0a0a" />
+
+  <!-- Open Graph / Social Preview -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Utogbo Timothy — Brand Manager &amp; Creative Strategist" />
+  <meta property="og:description" content="Brand management, social media strategy, video production, and visual storytelling for fashion, lifestyle, corporate, and faith-based brands." />
+
+  <!-- Minimalist Inline SVG Favicon -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%230a0a0a'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' fill='%23f5f4f0' font-family='Georgia, serif' font-size='26' letter-spacing='2'%3EUT%3C/text%3E%3C/svg%3E" />
+
+  <!-- Editorial Typography: Cormorant Garamond (Display Serif), Inter (Body Sans), Space Mono (Metadata) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Inter:wght@300;400;500;600&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet" />
+
+  <style>
+    /* ==========================================================================
+       1. DESIGN TOKENS & BASE SYSTEM
+       ========================================================================== */
+    :root {
+      --bg-dark: #0a0a0a;
+      --bg-dark-elevated: #131313;
+      --bg-dark-card: #161616;
+      --bg-light: #f5f4f0;
+      --bg-white: #ffffff;
+
+      --text-on-dark: #f5f4f0;
+      --text-muted-dark: #a0a09b;
+      --text-on-light: #111111;
+      --text-muted-light: #5c5c58;
+
+      --border-dark: rgba(245, 244, 240, 0.12);
+      --border-dark-strong: rgba(245, 244, 240, 0.28);
+      --border-light: rgba(17, 17, 17, 0.12);
+      --border-light-strong: rgba(17, 17, 17, 0.28);
+
+      --font-serif: 'Cormorant Garamond', Georgia, serif;
+      --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      --font-mono: 'Space Mono', ui-monospace, SFMono-Regular, monospace;
+
+      --ease-editorial: cubic-bezier(0.16, 1, 0.3, 1);
+      --container-max: 1320px;
+      --gutter: clamp(1.25rem, 4vw, 3.5rem);
+      --section-pad: clamp(4.5rem, 9vw, 8.5rem);
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      font-size: 16px;
+      background-color: var(--bg-dark);
+      color: var(--text-on-dark);
+    }
+
+    body {
+      font-family: var(--font-sans);
+      font-weight: 400;
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+      overflow-x: hidden;
+    }
+
+    body.no-scroll {
+      overflow: hidden;
+    }
+
+    img, video {
+      display: block;
+      max-width: 100%;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    button {
+      font: inherit;
+      color: inherit;
+      background: none;
+      border: none;
+      cursor: pointer;
+    }
+
+    :focus-visible {
+      outline: 2px solid currentColor;
+      outline-offset: 3px;
+    }
+
+    .container {
+      width: 100%;
+      max-width: var(--container-max);
+      margin-inline: auto;
+      padding-inline: var(--gutter);
+    }
+
+    .sr-only {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      padding: 0;
+      margin: -1px;
+      overflow: hidden;
+      clip: rect(0, 0, 0, 0);
+      white-space: nowrap;
+      border: 0;
+    }
+
+    /* ==========================================================================
+       2. TYPOGRAPHY & REUSABLE UI ELEMENTS
+       ========================================================================== */
+    .eyebrow {
+      font-family: var(--font-mono);
+      font-size: 0.72rem;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.75rem;
+    }
+
+    .eyebrow::before {
+      content: "";
+      width: 24px;
+      height: 1px;
+      background-color: currentColor;
+      opacity: 0.6;
+    }
+
+    .section-dark {
+      background-color: var(--bg-dark);
+      color: var(--text-on-dark);
+    }
+
+    .section-light {
+      background-color: var(--bg-light);
+      color: var(--text-on-light);
+    }
+
+    .section-white {
+      background-color: var(--bg-white);
+      color: var(--text-on-light);
+    }
+
+    .section-pad {
+      padding-block: var(--section-pad);
+    }
+
+    .display-title {
+      font-family: var(--font-serif);
+      font-weight: 400;
+      line-height: 1.02;
+      letter-spacing: -0.02em;
+    }
+
+    .section-header {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 1.5rem;
+      margin-bottom: clamp(2.5rem, 5vw, 4.5rem);
+      padding-bottom: 2rem;
+      border-bottom: 1px solid var(--border-dark);
+    }
+
+    .section-light .section-header,
+    .section-white .section-header {
+      border-bottom-color: var(--border-light);
+    }
+
+    @media (min-width: 900px) {
+      .section-header--split {
+        grid-template-columns: 1.15fr 0.85fr;
+        align-items: end;
+      }
+    }
+
+    .section-heading {
+      font-family: var(--font-serif);
+      font-weight: 400;
+      font-size: clamp(2.4rem, 4.8vw, 4.1rem);
+      line-height: 1.05;
+      letter-spacing: -0.02em;
+      margin-top: 0.75rem;
+    }
+
+    .section-heading em {
+      font-style: italic;
+      font-weight: 400;
+    }
+
+    .section-intro {
+      font-size: 0.98rem;
+      line-height: 1.7;
+      max-width: 48ch;
+    }
+
+    .section-dark .section-intro {
+      color: var(--text-muted-dark);
+    }
+
+    .section-light .section-intro,
+    .section-white .section-intro {
+      color: var(--text-muted-light);
+    }
+
+    /* Buttons */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.75rem;
+      padding: 0.95rem 1.85rem;
+      font-family: var(--font-mono);
+      font-size: 0.75rem;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      border: 1px solid transparent;
+      transition: transform 0.35s var(--ease-editorial), background-color 0.35s var(--ease-editorial), color 0.35s var(--ease-editorial), border-color 0.35s var(--ease-editorial);
+    }
+
+    .btn:hover {
+      transform: translateY(-2px);
+    }
+
+    .btn-primary-dark {
+      background-color: var(--text-on-dark);
+      color: var(--bg-dark);
+      border-color: var(--text-on-dark);
+    }
+
+    .btn-primary-dark:hover {
+      background-color: transparent;
+      color: var(--text-on-dark);
+    }
+
+    .btn-outline-dark {
+      background-color: transparent;
+      color: var(--text-on-dark);
+      border-color: var(--border-dark-strong);
+    }
+
+    .btn-outline-dark:hover {
+      background-color: var(--text-on-dark);
+      color: var(--bg-dark);
+      border-color: var(--text-on-dark);
+    }
+
+    .btn-primary-light {
+      background-color: var(--bg-dark);
+      color: var(--bg-white);
+      border-color: var(--bg-dark);
+    }
+
+    .btn-primary-light:hover {
+      background-color: transparent;
+      color: var(--bg-dark);
+    }
+
+    .btn-arrow {
+      transition: transform 0.35s var(--ease-editorial);
+    }
+
+    .btn:hover .btn-arrow {
+      transform: translateX(4px);
+    }
+
+    /* Scroll Reveal */
+    .reveal {
+      opacity: 0;
+      transform: translateY(24px);
+      transition: opacity 0.85s var(--ease-editorial), transform 0.85s var(--ease-editorial);
+    }
+
+    .reveal.is-visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      .reveal { opacity: 1; transform: none; transition: none; }
+      .marquee-track { animation: none !important; }
+    }
+
+    /* ==========================================================================
+       3. NAVIGATION HEADER & MOBILE DRAWER
+       ========================================================================== */
+    .site-header {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      z-index: 100;
+      padding-block: 1.2rem;
+      background-color: rgba(10, 10, 10, 0.78);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      border-bottom: 1px solid rgba(245, 244, 240, 0.08);
+      transition: padding 0.35s var(--ease-editorial), background-color 0.35s var(--ease-editorial);
+    }
+
+    .site-header.is-scrolled {
+      padding-block: 0.9rem;
+      background-color: rgba(10, 10, 10, 0.94);
+    }
+
+    .nav-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 2rem;
+    }
+
+    .brand-mark {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.85rem;
+      font-family: var(--font-mono);
+      font-size: 0.78rem;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: var(--text-on-dark);
+      white-space: nowrap;
+    }
+
+    .brand-monogram {
+      width: 34px;
+      height: 34px;
+      display: grid;
+      place-items: center;
+      border: 1px solid var(--border-dark-strong);
+      font-family: var(--font-serif);
+      font-size: 1rem;
+      letter-spacing: 0.05em;
+    }
+
+    .nav-links {
+      display: none;
+      align-items: center;
+      gap: 2rem;
+      list-style: none;
+    }
+
+    .nav-links a {
+      font-family: var(--font-mono);
+      font-size: 0.72rem;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--text-muted-dark);
+      position: relative;
+      transition: color 0.3s ease;
+    }
+
+    .nav-links a::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      bottom: -4px;
+      width: 100%;
+      height: 1px;
+      background-color: var(--text-on-dark);
+      transform: scaleX(0);
+      transform-origin: right;
+      transition: transform 0.35s var(--ease-editorial);
+    }
+
+    .nav-links a:hover,
+    .nav-links a:focus-visible {
+      color: var(--text-on-dark);
+    }
+
+    .nav-links a:hover::after {
+      transform: scaleX(1);
+      transform-origin: left;
+    }
+
+    .nav-cta-wrap {
+      display: none;
+      align-items: center;
+      gap: 1.25rem;
+    }
+
+    .availability-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      font-family: var(--font-mono);
+      font-size: 0.68rem;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--text-muted-dark);
+    }
+
+    .availability-dot {
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background-color: #d4d4d0;
+      box-shadow: 0 0 0 3px rgba(212, 212, 208, 0.2);
+    }
+
+    @media (min-width: 1024px) {
+      .nav-links,
+      .nav-cta-wrap {
+        display: flex;
+      }
+      .menu-toggle {
+        display: none;
+      }
+    }
+
+    .menu-toggle {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.6rem;
+      font-family: var(--font-mono);
+      font-size: 0.72rem;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--text-on-dark);
+      padding: 0.45rem 0.75rem;
+      border: 1px solid var(--border-dark);
+    }
+
+    /* Mobile Menu Overlay */
+    .mobile-drawer {
+      position: fixed;
+      inset: 0;
+      background-color: var(--bg-dark);
+      color: var(--text-on-dark);
+      z-index: 200;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      padding: 2rem var(--gutter) 3rem;
+      opacity: 0;
+      visibility: hidden;
+      transform: translateY(-12px);
+      transition: opacity 0.4s var(--ease-editorial), visibility 0.4s, transform 0.4s var(--ease-editorial);
+    }
+
+    .mobile-drawer.is-open {
+      opacity: 1;
+      visibility: visible;
+      transform: translateY(0);
+    }
+
+    .mobile-drawer-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .mobile-nav-list {
+      list-style: none;
+      display: grid;
+      gap: 1.15rem;
+      margin-block: auto;
+    }
+
+    .mobile-nav-list a {
+      font-family: var(--font-serif);
+      font-size: clamp(2.1rem, 8vw, 3.2rem);
+      line-height: 1.15;
+      display: inline-flex;
+      align-items: baseline;
+      gap: 1rem;
+      transition: opacity 0.25s ease, transform 0.35s var(--ease-editorial);
+    }
+
+    .mobile-nav-list a span {
+      font-family: var(--font-mono);
+      font-size: 0.75rem;
+      color: var(--text-muted-dark);
+    }
+
+    .mobile-nav-list a:hover {
+      transform: translateX(8px);
+    }
+
+    .mobile-drawer-footer {
+      border-top: 1px solid var(--border-dark);
+      padding-top: 1.5rem;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 1rem;
+      font-family: var(--font-mono);
+      font-size: 0.72rem;
+      color: var(--text-muted-dark);
+    }
+
+    /* ==========================================================================
+       4. HERO SECTION
+       ========================================================================== */
+    .hero {
+      position: relative;
+      min-height: 100svh;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      padding-top: clamp(6.5rem, 11vw, 8.5rem);
+      padding-bottom: 0;
+      overflow: hidden;
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: clamp(2.5rem, 5vw, 4rem);
+      align-items: center;
+      padding-bottom: clamp(3rem, 6vw, 4.5rem);
+    }
+
+    @media (min-width: 960px) {
+      .hero-grid {
+        grid-template-columns: 1.2fr 0.8fr;
+        gap: clamp(3rem, 5vw, 5rem);
+      }
+    }
+
+    .hero-roles {
+      font-family: var(--font-mono);
+      font-size: 0.74rem;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--text-muted-dark);
+      margin-bottom: 1.5rem;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem 1.1rem;
+    }
+
+    .hero-title {
+      font-size: clamp(3.3rem, 8.2vw, 7.2rem);
+      margin-bottom: 1.5rem;
+    }
+
+    .hero-title .line-italic {
+      display: block;
+      font-style: italic;
+      color: rgba(245, 244, 240, 0.82);
+    }
+
+    .hero-lead {
+      font-size: clamp(1rem, 1.4vw, 1.18rem);
+      color: var(--text-muted-dark);
+      max-width: 54ch;
+      line-height: 1.75;
+      margin-bottom: 2.4rem;
+    }
+
+    .hero-lead strong {
+      color: var(--text-on-dark);
+      font-weight: 500;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1rem;
+      align-items: center;
+    }
+
+    .hero-visual {
+      position: relative;
+    }
+
+    .hero-frame {
+      position: relative;
+      aspect-ratio: 4 / 5;
+      max-height: 620px;
+      width: 100%;
+      overflow: hidden;
+      background-color: var(--bg-dark-elevated);
+      border: 1px solid var(--border-dark);
+    }
+
+    .hero-frame img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      filter: grayscale(100%) contrast(1.08);
+      transition: transform 1.2s var(--ease-editorial), filter 0.8s ease;
+    }
+
+    .hero-frame:hover img {
+      transform: scale(1.03);
+      filter: grayscale(35%) contrast(1.05);
+    }
+
+    .hero-frame-caption {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding-top: 0.9rem;
+      font-family: var(--font-mono);
+      font-size: 0.68rem;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--text-muted-dark);
+      border-top: 1px solid var(--border-dark);
+      margin-top: 0.9rem;
+    }
+
+    /* Editorial Marquee Strip */
+    .marquee-strip {
+      border-top: 1px solid var(--border-dark);
+      border-bottom: 1px solid var(--border-dark);
+      padding-block: 1rem;
+      overflow: hidden;
+      background-color: var(--bg-dark-elevated);
+    }
+
+    .marquee-track {
+      display: flex;
+      width: max-content;
+      gap: 2.5rem;
+      animation: marqueeScroll 32s linear infinite;
+    }
+
+    .marquee-item {
+      font-family: var(--font-mono);
+      font-size: 0.72rem;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--text-muted-dark);
+      white-space: nowrap;
+      display: inline-flex;
+      align-items: center;
+      gap: 2.5rem;
+    }
+
+    .marquee-item::after {
+      content: "◆";
+      font-size: 0.5rem;
+      opacity: 0.5;
+    }
+
+    @keyframes marqueeScroll {
+      from { transform: translateX(0); }
+      to { transform: translateX(-50%); }
+    }
+
+    /* ==========================================================================
+       5. ABOUT SECTION
+       ========================================================================== */
+    .about-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: clamp(2.5rem, 6vw, 5rem);
+      align-items: start;
+    }
+
+    @media (min-width: 960px) {
+      .about-grid {
+        grid-template-columns: 0.85fr 1.15fr;
+      }
+    }
+
+    .about-portrait-box {
+      position: relative;
+      background-color: #e9e7e1;
+      aspect-ratio: 4 / 5;
+      overflow: hidden;
+      border: 1px solid var(--border-light);
+    }
+
+    .about-portrait-box img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      filter: grayscale(100%) contrast(1.04);
+      transition: transform 0.9s var(--ease-editorial);
+    }
+
+    .about-portrait-box:hover img {
+      transform: scale(1.03);
+    }
+
+    .about-meta-note {
+      margin-top: 1rem;
+      display: flex;
+      justify-content: space-between;
+      font-family: var(--font-mono);
+      font-size: 0.7rem;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--text-muted-light);
+    }
+
+    .about-statement {
+      font-family: var(--font-serif);
+      font-size: clamp(1.65rem, 3vw, 2.35rem);
+      line-height: 1.25;
+      margin-bottom: 1.8rem;
+      color: var(--text-on-light);
+    }
+
+    .about-body {
+      display: grid;
+      gap: 1.2rem;
+      font-size: 1rem;
+      line-height: 1.8;
+      color: var(--text-muted-light);
+      margin-bottom: 2.5rem;
+    }
+
+    .about-body strong {
+      color: var(--text-on-light);
+      font-weight: 600;
+    }
+
+    .pillars-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      border-top: 1px solid var(--border-light);
+    }
+
+    @media (min-width: 640px) {
+      .pillars-grid {
+        grid-template-columns: repeat(3, 1fr);
+      }
+    }
+
+    .pillar-item {
+      padding: 1.5rem 1.25rem 1.5rem 0;
+      border-bottom: 1px solid var(--border-light);
+    }
+
+    @media (min-width: 640px) {
+      .pillar-item {
+        padding: 1.6rem 1.5rem;
+        border-right: 1px solid var(--border-light);
+      }
+      .pillar-item:first-child { padding-left: 0; }
+      .pillar-item:last-child { border-right: none; padding-right: 0; }
+    }
+
+    .pillar-label {
+      font-family: var(--font-mono);
+      font-size: 0.68rem;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--text-muted-light);
+      margin-bottom: 0.5rem;
+    }
+
+    .pillar-title {
+      font-family: var(--font-serif);
+      font-size: 1.35rem;
+      font-weight: 500;
+      margin-bottom: 0.45rem;
+    }
+
+    .pillar-desc {
+      font-size: 0.88rem;
+      color: var(--text-muted-light);
+      line-height: 1.55;
+    }
+
+    /* ==========================================================================
+       6. SERVICES SECTION
+       ========================================================================== */
+    .services-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      border-top: 1px solid var(--border-light);
+      border-left: 1px solid var(--border-light);
+    }
+
+    @media (min-width: 680px) {
+      .services-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    @media (min-width: 1080px) {
+      .services-grid {
+        grid-template-columns: repeat(4, 1fr);
+      }
+    }
+
+    .service-card {
+      padding: clamp(1.75rem, 3vw, 2.4rem);
+      border-right: 1px solid var(--border-light);
+      border-bottom: 1px solid var(--border-light);
+      background-color: var(--bg-white);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 2.25rem;
+      transition: background-color 0.4s var(--ease-editorial), color 0.4s var(--ease-editorial);
+    }
+
+    .service-card:hover {
+      background-color: var(--bg-dark);
+      color: var(--text-on-dark);
+    }
+
+    .service-index {
+      font-family: var(--font-mono);
+      font-size: 0.72rem;
+      letter-spacing: 0.14em;
+      color: var(--text-muted-light);
+      transition: color 0.4s ease;
+    }
+
+    .service-card:hover .service-index {
+      color: var(--text-muted-dark);
+    }
+
+    .service-title {
+      font-family: var(--font-serif);
+      font-size: 1.55rem;
+      font-weight: 500;
+      line-height: 1.2;
+      margin-bottom: 0.75rem;
+    }
+
+    .service-desc {
+      font-size: 0.9rem;
+      line-height: 1.65;
+      color: var(--text-muted-light);
+      transition: color 0.4s ease;
+    }
+
+    .service-card:hover .service-desc {
+      color: var(--text-muted-dark);
+    }
+
+    /* ==========================================================================
+       7. PORTFOLIO SECTION & FILTERS
+       ========================================================================== */
+    .filter-bar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.65rem;
+      margin-bottom: 2.75rem;
+    }
+
+    .filter-btn {
+      font-family: var(--font-mono);
+      font-size: 0.72rem;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      padding: 0.65rem 1.15rem;
+      border: 1px solid var(--border-dark);
+      color: var(--text-muted-dark);
+      transition: all 0.3s var(--ease-editorial);
+    }
+
+    .filter-btn:hover {
+      border-color: var(--text-on-dark);
+      color: var(--text-on-dark);
+    }
+
+    .filter-btn[aria-pressed="true"] {
+      background-color: var(--text-on-dark);
+      color: var(--bg-dark);
+      border-color: var(--text-on-dark);
+    }
+
+    .portfolio-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 2.25rem;
+    }
+
+    @media (min-width: 760px) {
+      .portfolio-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 2.5rem 2rem;
+      }
+      .project-card--featured {
+        grid-column: span 2;
+      }
+    }
+
+    .project-card {
+      background-color: var(--bg-dark-card);
+      border: 1px solid var(--border-dark);
+      display: flex;
+      flex-direction: column;
+      transition: border-color 0.4s var(--ease-editorial), transform 0.45s var(--ease-editorial);
+    }
+
+    .project-card:hover {
+      border-color: var(--border-dark-strong);
+      transform: translateY(-4px);
+    }
+
+    @media (min-width: 760px) {
+      .project-card--featured {
+        display: grid;
+        grid-template-columns: 1.25fr 0.75fr;
+      }
+    }
+
+    .project-media {
+      position: relative;
+      aspect-ratio: 16 / 11;
+      overflow: hidden;
+      background-color: #1c1c1c;
+    }
+
+    .project-card--featured .project-media {
+      aspect-ratio: 16 / 10;
+      height: 100%;
+    }
+
+    .project-media img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      filter: grayscale(40%) contrast(1.04);
+      transition: transform 0.9s var(--ease-editorial), filter 0.6s ease;
+    }
+
+    .project-card:hover .project-media img {
+      transform: scale(1.05);
+      filter: grayscale(0%) contrast(1.04);
+    }
+
+    .media-badges {
+      position: absolute;
+      top: 1rem;
+      left: 1rem;
+      right: 1rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      pointer-events: none;
+    }
+
+    .media-badge {
+      font-family: var(--font-mono);
+      font-size: 0.65rem;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      padding: 0.4rem 0.7rem;
+      background-color: rgba(10, 10, 10, 0.82);
+      backdrop-filter: blur(8px);
+      border: 1px solid rgba(245, 244, 240, 0.2);
+      color: var(--text-on-dark);
+    }
+
+    .project-content {
+      padding: clamp(1.5rem, 3vw, 2.25rem);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 1.5rem;
+      flex: 1;
+    }
+
+    .project-meta {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 1rem;
+      font-family: var(--font-mono);
+      font-size: 0.68rem;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--text-muted-dark);
+      margin-bottom: 0.75rem;
+    }
+
+    .project-title {
+      font-family: var(--font-serif);
+      font-size: clamp(1.75rem, 2.6vw, 2.3rem);
+      font-weight: 400;
+      line-height: 1.12;
+      margin-bottom: 0.85rem;
+    }
+
+    .project-desc {
+      font-size: 0.94rem;
+      line-height: 1.7;
+      color: var(--text-muted-dark);
+    }
+
+    .project-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+      margin-top: 1.25rem;
+    }
+
+    .project-tag {
+      font-family: var(--font-mono);
+      font-size: 0.64rem;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      padding: 0.32rem 0.65rem;
+      border: 1px solid var(--border-dark);
+      color: var(--text-muted-dark);
+    }
+
+    .project-footer {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+      padding-top: 1.25rem;
+      border-top: 1px solid var(--border-dark);
+    }
+
+    .project-action-btn {
+      font-family: var(--font-mono);
+      font-size: 0.72rem;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.55rem;
+      color: var(--text-on-dark);
+      transition: opacity 0.25s ease;
+    }
+
+    .project-action-btn:hover {
+      opacity: 0.75;
+    }
+
+    .project-ext-link {
+      font-family: var(--font-mono);
+      font-size: 0.68rem;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--text-muted-dark);
+      border-bottom: 1px solid transparent;
+      transition: color 0.25s ease, border-color 0.25s ease;
+    }
+
+    .project-ext-link:hover {
+      color: var(--text-on-dark);
+      border-bottom-color: var(--text-on-dark);
+    }
+
+    /* ==========================================================================
+       8. EXPERIENCE SECTION
+       ========================================================================== */
+    .experience-list {
+      border-top: 1px solid var(--border-light);
+    }
+
+    .exp-row {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 1.25rem 2.5rem;
+      padding-block: clamp(2rem, 4vw, 3rem);
+      border-bottom: 1px solid var(--border-light);
+    }
+
+    @media (min-width: 860px) {
+      .exp-row {
+        grid-template-columns: 0.32fr 0.68fr;
+      }
+    }
+
+    .exp-period {
+      font-family: var(--font-mono);
+      font-size: 0.74rem;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--text-muted-light);
+      margin-bottom: 0.45rem;
+    }
+
+    .exp-org {
+      font-family: var(--font-serif);
+      font-size: 1.65rem;
+      font-weight: 500;
+      line-height: 1.2;
+    }
+
+    .exp-role {
+      font-size: 1.08rem;
+      font-weight: 600;
+      margin-bottom: 0.75rem;
+      color: var(--text-on-light);
+    }
+
+    .exp-summary {
+      font-size: 0.96rem;
+      color: var(--text-muted-light);
+      line-height: 1.7;
+      margin-bottom: 1.15rem;
+      max-width: 66ch;
+    }
+
+    .exp-bullets {
+      list-style: none;
+      display: grid;
+      gap: 0.5rem;
+    }
+
+    .exp-bullets li {
+      position: relative;
+      padding-left: 1.25rem;
+      font-size: 0.92rem;
+      color: var(--text-muted-light);
+    }
+
+    .exp-bullets li::before {
+      content: "—";
+      position: absolute;
+      left: 0;
+      color: var(--text-on-light);
+    }
+
+    .placeholder-note {
+      font-family: var(--font-mono);
+      font-size: 0.72rem;
+      letter-spacing: 0.06em;
+      color: var(--text-muted-light);
+      background-color: rgba(17, 17, 17, 0.05);
+      padding: 0.2rem 0.55rem;
+      display: inline-block;
+      margin-top: 0.65rem;
+    }
+
+    /* ==========================================================================
+       9. TOOLS & SKILLS SECTION
+       ========================================================================== */
+    .tools-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 1.5rem;
+    }
+
+    @media (min-width: 720px) {
+      .tools-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    @media (min-width: 1120px) {
+      .tools-grid {
+        grid-template-columns: repeat(4, 1fr);
+      }
+    }
+
+    .tool-cluster {
+      border: 1px solid var(--border-dark);
+      background-color: var(--bg-dark-elevated);
+      padding: 2rem 1.75rem;
+      display: flex;
+      flex-direction: column;
+      gap: 1.25rem;
+    }
+
+    .tool-cluster-num {
+      font-family: var(--font-mono);
+      font-size: 0.7rem;
+      letter-spacing: 0.14em;
+      color: var(--text-muted-dark);
+    }
+
+    .tool-cluster-title {
+      font-family: var(--font-serif);
+      font-size: 1.55rem;
+      font-weight: 400;
+      line-height: 1.2;
+      padding-bottom: 1rem;
+      border-bottom: 1px solid var(--border-dark);
+    }
+
+    .tool-list {
+      list-style: none;
+      display: grid;
+      gap: 0.75rem;
+    }
+
+    .tool-list li {
+      font-size: 0.92rem;
+      color: var(--text-muted-dark);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.75rem;
+    }
+
+    .tool-list li span {
+      font-family: var(--font-mono);
+      font-size: 0.65rem;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      opacity: 0.65;
+    }
+
+    /* ==========================================================================
+       10. CONTACT SECTION & FOOTER
+       ========================================================================== */
+    .contact-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: clamp(2.5rem, 6vw, 5rem);
+    }
+
+    @media (min-width: 960px) {
+      .contact-grid {
+        grid-template-columns: 0.9fr 1.1fr;
+      }
+    }
+
+    .contact-channels {
+      display: grid;
+      border-top: 1px solid var(--border-light);
+      margin-top: 2rem;
+    }
+
+    .channel-row {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 0.75rem;
+      padding-block: 1.25rem;
+      border-bottom: 1px solid var(--border-light);
+    }
+
+    .channel-label {
+      font-family: var(--font-mono);
+      font-size: 0.7rem;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--text-muted-light);
+    }
+
+    .channel-value {
+      font-size: 1rem;
+      font-weight: 500;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.65rem;
+      transition: opacity 0.25s ease;
+    }
+
+    .channel-value:hover {
+      opacity: 0.65;
+    }
+
+    .copy-btn {
+      font-family: var(--font-mono);
+      font-size: 0.64rem;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      padding: 0.28rem 0.55rem;
+      border: 1px solid var(--border-light-strong);
+    }
+
+    .contact-form {
+      background-color: var(--bg-white);
+      border: 1px solid var(--border-light);
+      padding: clamp(1.75rem, 4vw, 3rem);
+      display: grid;
+      gap: 1.4rem;
+    }
+
+    .form-row-2 {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 1.4rem;
+    }
+
+    @media (min-width: 640px) {
+      .form-row-2 {
+        grid-template-columns: 1fr 1fr;
+      }
+    }
+
+    .field-group {
+      display: grid;
+      gap: 0.5rem;
+    }
+
+    .field-label {
+      font-family: var(--font-mono);
+      font-size: 0.68rem;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--text-muted-light);
+    }
+
+    .field-input,
+    .field-select,
+    .field-textarea {
+      width: 100%;
+      font-family: var(--font-sans);
+      font-size: 0.96rem;
+      color: var(--text-on-light);
+      background-color: transparent;
+      border: none;
+      border-bottom: 1px solid var(--border-light-strong);
+      padding: 0.7rem 0;
+      border-radius: 0;
+      transition: border-color 0.3s ease;
+    }
+
+    .field-input:focus,
+    .field-select:focus,
+    .field-textarea:focus {
+      outline: none;
+      border-bottom-color: var(--bg-dark);
+    }
+
+    .field-textarea {
+      min-height: 120px;
+      resize: vertical;
+    }
+
+    .form-status {
+      font-size: 0.9rem;
+      padding: 0.9rem 1rem;
+      border: 1px solid var(--border-light-strong);
+      background-color: var(--bg-light);
+      display: none;
+    }
+
+    .form-status.is-visible {
+      display: block;
+    }
+
+    /* Footer */
+    .site-footer {
+      background-color: var(--bg-dark);
+      color: var(--text-on-dark);
+      border-top: 1px solid var(--border-dark);
+      padding-block: 3rem 2.25rem;
+    }
+
+    .footer-inner {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 1.5rem;
+      padding-bottom: 2rem;
+      border-bottom: 1px solid var(--border-dark);
+    }
+
+    .footer-bottom {
+      padding-top: 1.5rem;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 1rem;
+      font-family: var(--font-mono);
+      font-size: 0.68rem;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--text-muted-dark);
+    }
+
+    /* ==========================================================================
+       11. PROJECT CASE STUDY MODAL / LIGHTBOX
+       ========================================================================== */
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      z-index: 300;
+      background-color: rgba(10, 10, 10, 0.88);
+      backdrop-filter: blur(10px);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: clamp(1rem, 3vw, 2.5rem);
+      opacity: 0;
+      visibility: hidden;
+      transition: opacity 0.35s var(--ease-editorial), visibility 0.35s;
+    }
+
+    .modal-backdrop.is-open {
+      opacity: 1;
+      visibility: visible;
+    }
+
+    .modal-dialog {
+      background-color: var(--bg-dark-elevated);
+      color: var(--text-on-dark);
+      border: 1px solid var(--border-dark-strong);
+      width: 100%;
+      max-width: 980px;
+      max-height: 90vh;
+      overflow-y: auto;
+      transform: translateY(16px);
+      transition: transform 0.4s var(--ease-editorial);
+    }
+
+    .modal-backdrop.is-open .modal-dialog {
+      transform: translateY(0);
+    }
+
+    .modal-topbar {
+      position: sticky;
+      top: 0;
+      z-index: 5;
+      background-color: rgba(19, 19, 19, 0.95);
+      backdrop-filter: blur(8px);
+      border-bottom: 1px solid var(--border-dark);
+      padding: 1.1rem 1.75rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .modal-close {
+      font-family: var(--font-mono);
+      font-size: 0.72rem;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      padding: 0.45rem 0.9rem;
+      border: 1px solid var(--border-dark-strong);
+    }
+
+    .modal-close:hover {
+      background-color: var(--text-on-dark);
+      color: var(--bg-dark);
+    }
+
+    .modal-body {
+      padding: clamp(1.5rem, 4vw, 2.75rem);
+      display: grid;
+      gap: 2rem;
+    }
+
+    .modal-media-stage {
+      aspect-ratio: 16 / 9;
+      background-color: #050505;
+      border: 1px solid var(--border-dark);
+      overflow: hidden;
+      position: relative;
+      display: grid;
+      place-items: center;
+    }
+
+    .modal-media-stage img,
+    .modal-media-stage video {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .modal-video-placeholder {
+      position: absolute;
+      bottom: 1rem;
+      left: 1rem;
+      right: 1rem;
+      background: rgba(10, 10, 10, 0.85);
+      border: 1px solid var(--border-dark);
+      padding: 0.75rem 1rem;
+      font-family: var(--font-mono);
+      font-size: 0.68rem;
+      letter-spacing: 0.08em;
+      color: var(--text-muted-dark);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 1rem;
+    }
+
+    .modal-details-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 2rem;
+    }
+
+    @media (min-width: 760px) {
+      .modal-details-grid {
+        grid-template-columns: 1.3fr 0.7fr;
+      }
+    }
+
+    .modal-sidebar {
+      border-top: 1px solid var(--border-dark);
+      padding-top: 1.25rem;
+      display: grid;
+      gap: 1.1rem;
+      align-content: start;
+    }
+
+    @media (min-width: 760px) {
+      .modal-sidebar {
+        border-top: none;
+        border-left: 1px solid var(--border-dark);
+        padding-top: 0;
+        padding-left: 1.75rem;
+      }
+    }
+
+    .modal-meta-block h4 {
+      font-family: var(--font-mono);
+      font-size: 0.66rem;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--text-muted-dark);
+      margin-bottom: 0.35rem;
+    }
+
+    .modal-meta-block p {
+      font-size: 0.92rem;
+      color: var(--text-on-dark);
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ========================================================================
+       NAVIGATION
+       ======================================================================== -->
+  <header class="site-header" id="siteHeader">
+    <div class="container nav-inner">
+      <a href="#home" class="brand-mark" aria-label="Utogbo Timothy Home">
+        <span class="brand-monogram" aria-hidden="true">UT</span>
+        <span>Utogbo Timothy</span>
+      </a>
+
+      <nav aria-label="Primary Navigation">
+        <ul class="nav-links">
+          <li><a href="#about">About</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#portfolio">Work</a></li>
+          <li><a href="#experience">Experience</a></li>
+          <li><a href="#tools">Tools</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-cta-wrap">
+        <span class="availability-pill">
+          <span class="availability-dot" aria-hidden="true"></span>
+          Open for Remote &amp; Contract
+        </span>
+        <a href="#contact" class="btn btn-outline-dark" style="padding: 0.6rem 1.15rem;">Inquire</a>
+      </div>
+
+      <button class="menu-toggle" id="menuOpenBtn" aria-expanded="false" aria-controls="mobileDrawer">
+        Menu <span>+</span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Mobile Full-Screen Drawer -->
+  <div class="mobile-drawer" id="mobileDrawer" aria-hidden="true" role="dialog" aria-label="Mobile Navigation">
+    <div class="mobile-drawer-top">
+      <span class="brand-mark">
+        <span class="brand-monogram" aria-hidden="true">UT</span>
+        <span>Utogbo Timothy</span>
+      </span>
+      <button class="menu-toggle" id="menuCloseBtn" aria-label="Close Menu">Close ×</button>
+    </div>
+
+    <ul class="mobile-nav-list">
+      <li><a href="#about" class="mobile-nav-link"><span>01</span> About</a></li>
+      <li><a href="#services" class="mobile-nav-link"><span>02</span> Services</a></li>
+      <li><a href="#portfolio" class="mobile-nav-link"><span>03</span> Selected Work</a></li>
+      <li><a href="#experience" class="mobile-nav-link"><span>04</span> Experience</a></li>
+      <li><a href="#tools" class="mobile-nav-link"><span>05</span> Tools &amp; Skills</a></li>
+      <li><a href="#contact" class="mobile-nav-link"><span>06</span> Contact</a></li>
+    </ul>
+
+    <div class="mobile-drawer-footer">
+      <span>Brand Manager &amp; Media Head — FunmiBello</span>
+      <span>Abuja, Nigeria · Remote Worldwide</span>
+    </div>
+  </div>
+
+  <main>
+    <!-- ======================================================================
+         1. HOME / HERO
+         ====================================================================== -->
+    <section class="hero section-dark" id="home">
+      <div class="container hero-grid">
+        <div>
+          <div class="hero-roles">
+            <span>Brand Manager</span>
+            <span>·</span>
+            <span>Social Media Strategist</span>
+            <span>·</span>
+            <span>Multimedia Creator &amp; Videographer</span>
+          </div>
+
+          <h1 class="display-title hero-title">
+            Utogbo
+            <span class="line-italic">Timothy.</span>
+          </h1>
+
+          <p class="hero-lead">
+            I help fashion houses, lifestyle businesses, corporate brands, and faith-based institutions build commanding digital presence through
+            <strong>brand strategy, creative direction, video production, and purposeful storytelling.</strong>
+            Currently serving as Brand Manager &amp; Media Head at <strong>FunmiBello</strong>.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#portfolio" class="btn btn-primary-dark">
+              View My Work <span class="btn-arrow" aria-hidden="true">→</span>
+            </a>
+            <a href="#contact" class="btn btn-outline-dark">
+              Let’s Work Together
+            </a>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <figure>
+            <div class="hero-frame">
+              <!-- Replace src with your personal editorial portrait or studio still -->
+              <img
+                src="./image/_DSC1682.JPG"
+                alt="Editorial creative portrait placeholder for Utogbo Timothy"
+                loading="eager"
+                onerror="handleImageFallback(this, 'UTOGBO TIMOTHY — EDITORIAL PORTRAIT')"
+              />
+            </div>
+            <figcaption class="hero-frame-caption">
+              <span>Media Head · FunmiBello</span>
+              <span>Creative Direction &amp; Digital Media</span>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+
+      <!-- Editorial Discipline Ticker -->
+      <div class="marquee-strip" aria-hidden="true">
+        <div class="marquee-track">
+          <span class="marquee-item">Social Media Management</span>
+          <span class="marquee-item">Brand Direction</span>
+          <span class="marquee-item">Video Production &amp; Editing</span>
+          <span class="marquee-item">Visual Storytelling</span>
+          <span class="marquee-item">Digital Media Strategy</span>
+          <span class="marquee-item">Social Advertising</span>
+          <span class="marquee-item">Social Media Management</span>
+          <span class="marquee-item">Brand Direction</span>
+          <span class="marquee-item">Video Production &amp; Editing</span>
+          <span class="marquee-item">Visual Storytelling</span>
+          <span class="marquee-item">Digital Media Strategy</span>
+          <span class="marquee-item">Social Advertising</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         2. ABOUT
+         ====================================================================== -->
+    <section class="section-light section-pad" id="about">
+      <div class="container">
+        <div class="section-header section-header--split reveal">
+          <div>
+            <span class="eyebrow"><!-- 01 / Profile --></span>
+            <h2 class="section-heading">Strategic mind.<br /><em>Visual execution.</em></h2>
+          </div>
+          <p class="section-intro">
+            Bridging executive brand thinking with hands-on production—from creative brief and shoot direction to final cut and multi-platform distribution.
+          </p>
+        </div>
+
+        <div class="about-grid">
+          <div class="reveal">
+            <div class="about-portrait-box">
+              <!-- Replace src with a behind-the-scenes production or portrait photograph -->
+              <img
+                src="./image/IMG_9276.JPG"
+                alt="Creative production and cinematography workspace placeholder"
+                loading="lazy"
+                onerror="handleImageFallback(this, 'BEHIND THE SCENES / STUDIO')"
+              />
+            </div>
+            <div class="about-meta-note">
+              <span>BEHIND THE LENNS</span>
+              <span>Strategy + Production</span>
+            </div>
+          </div>
+
+          <div class="reveal">
+            <p class="about-statement">
+              Modern brands don’t just need content—they need a cohesive visual voice backed by clear digital strategy.
+            </p>
+
+            <div class="about-body">
+              <p>
+                I am <strong>Utogbo Timothy</strong>, a multidisciplinary creative digital professional working across social media management, brand management, multimedia production, videography, video editing, and digital media strategy.
+              </p>
+              <p>
+                As <strong>Brand Manager and Media Head at FunmiBello</strong>, I oversee brand communication, social media ecosystems, content production, visual storytelling, and digital brand presence—ensuring every campaign reflects luxury, clarity, and cultural relevance.
+              </p>
+              <p>
+                Across fashion labels, lifestyle businesses, corporate institutions, and church communications, I operate comfortably as an independent end-to-end specialist or as a collaborative media lead for distributed international teams.
+              </p>
+            </div>
+
+            <div class="pillars-grid">
+              <div class="pillar-item">
+                <div class="pillar-label"><!--Pillar 01 --></div>
+                <h3 class="pillar-title">Brand Stewardship</h3>
+                <p class="pillar-desc">Aligning tone, visual identity, and messaging across every digital touchpoint.</p>
+              </div>
+              <div class="pillar-item">
+                <div class="pillar-label"><!--Pillar 02 --></div>
+                <h3 class="pillar-title">Visual Production</h3>
+                <p class="pillar-desc">Directing shoots, filming, and editing refined photo and video assets.</p>
+              </div>
+              <div class="pillar-item">
+                <div class="pillar-label"><!--Pillar 03 --></div>
+                <h3 class="pillar-title">Platform Growth</h3>
+                <p class="pillar-desc">Structuring calendars, campaigns, and paid media that turn attention into trust.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         3. SERVICES
+         ====================================================================== -->
+    <section class="section-white section-pad" id="services">
+      <div class="container">
+        <div class="section-header section-header--split reveal">
+          <div>
+            <!-- <span class="eyebrow">02 / Capabilities --</span> -->
+            <h2 class="section-heading">Core <em>Services</em></h2>
+          </div>
+          <p class="section-intro">
+            End-to-end brand, content, and social media solutions tailored for remote engagements, campaign retainers, and project-based creative direction.
+          </p>
+        </div>
+
+        <div class="services-grid reveal">
+          <article class="service-card">
+            <div class="service-index"><!-- 01 / MANAGEMENT --></div>
+            <div>
+              <h3 class="service-title">Social Media Management</h3>
+              <p class="service-desc">Full daily stewardship of brand channels—publishing cadence, community interaction, profile optimization, and platform consistency.</p>
+            </div>
+          </article>
+
+          <article class="service-card">
+            <div class="service-index"> <!-- 02 / STRATEGY --></div>
+            <div>
+              <h3 class="service-title">Social Media Strategy &amp; Content Planning</h3>
+              <p class="service-desc">Structured content pillars, editorial calendars, campaign rollouts, and audience-aligned messaging frameworks.</p>
+            </div>
+          </article>
+
+          <article class="service-card">
+            <div class="service-index"><!-- 03 / BRANDING --></div>
+            <div>
+              <h3 class="service-title">Brand Management &amp; Development</h3>
+              <p class="service-desc">Brand positioning, communication guidelines, visual cohesion, and ongoing reputation stewardship across digital channels.</p>
+            </div>
+          </article>
+
+          <article class="service-card">
+            <div class="service-index"><!-- 04 / VIDEO --></div>
+            <div>
+              <h3 class="service-title">Video Production &amp; Editing</h3>
+              <p class="service-desc">Concept-to-delivery filming, runway documentation, short-form reels, brand films, pacing, sound design, and color finishing.</p>
+            </div>
+          </article>
+
+          <article class="service-card">
+            <div class="service-index"><!-- 05 / PHOTOGRAPHY --></div>
+            <div>
+              <h3 class="service-title">Photography &amp; Visual Storytelling</h3>
+              <p class="service-desc">Editorial campaigns, lookbooks, event coverage, and lifestyle imagery crafted to elevate brand perception.</p>
+            </div>
+          </article>
+
+          <article class="service-card">
+            <div class="service-index"><!-- 06 / ADVERTISING --></div>
+            <div>
+              <h3 class="service-title">Digital Marketing &amp; Social Media Advertising</h3>
+              <p class="service-desc">Targeted paid social campaign setup, creative ad testing, funnel alignment, and conversion-focused media execution.</p>
+            </div>
+          </article>
+
+          <article class="service-card">
+            <div class="service-index"><!-- 07 / DIRECTION --></div>
+            <div>
+              <h3 class="service-title">Content Creation &amp; Creative Direction</h3>
+              <p class="service-desc">Moodboarding, art direction on set, styling coordination, and multi-format asset production for launches.</p>
+            </div>
+          </article>
+
+          <article class="service-card">
+            <div class="service-index"><!-- 08 / ENGAGEMENT --></div>
+            <div>
+              <h3 class="service-title">Social Media Growth &amp; Audience Engagement</h3>
+              <p class="service-desc">Cultivating active communities, refining content hooks, and strengthening organic visibility and audience retention.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         4. PORTFOLIO (DYNAMICALLY RENDERED & EASY TO UPDATE)
+         ====================================================================== -->
+    <section class="section-dark section-pad" id="portfolio">
+      <div class="container">
+        <div class="section-header section-header--split reveal">
+          <div>
+           <!--  <span class="eyebrow"> 03 / Selected Work  </span>> -->
+            <h2 class="section-heading">Featured <em>Projects</em></h2>
+          </div>
+          <p class="section-intro">
+            A curated selection of brand management, fashion campaigns, visual storytelling, and digital media execution. Select any project to inspect details, media slots, and deliverables.
+          </p>
+        </div>
+
+        <!-- Category Filters -->
+        <div class="filter-bar reveal" role="group" aria-label="Filter projects by discipline">
+          <button class="filter-btn" data-filter="all" aria-pressed="true">All Work</button>
+          <button class="filter-btn" data-filter="brand" aria-pressed="false">Brand &amp; Strategy</button>
+          <button class="filter-btn" data-filter="fashion" aria-pressed="false">Fashion &amp; Editorial</button>
+          <button class="filter-btn" data-filter="video" aria-pressed="false">Video &amp; Production</button>
+          <button class="filter-btn" data-filter="social" aria-pressed="false">Social &amp; Digital</button>
+        </div>
+
+        <!-- Portfolio Cards Mount Point -->
+        <div class="portfolio-grid" id="portfolioGrid" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         5. EXPERIENCE
+         ====================================================================== -->
+    <section class="section-light section-pad" id="experience">
+      <div class="container">
+        <div class="section-header section-header--split reveal">
+          <div>
+            <span class="eyebrow"></span>
+            <h2 class="section-heading">Professional <em>Experience</em></h2>
+          </div>
+          <p class="section-intro">
+            Leadership and hands-on creative execution across luxury fashion, apparel retail, independent media production, and large-scale communications.
+          </p>
+        </div>
+
+        <div class="experience-list">
+          <article class="exp-row reveal">
+            <div>
+              <div class="exp-period">DIGITAL MANAGER · 2023 – Present</div>
+              <h3 class="exp-org">FunmiBello</h3>
+            </div>
+            <div>
+              <h4 class="exp-role">Brand Manager &amp; Media Head</h4>
+              <p class="exp-summary">
+                Leading overall brand communication, digital brand presence, and multimedia content execution for FunmiBello across social platforms and seasonal fashion campaigns.
+              </p>
+              <ul class="exp-bullets">
+                <li>Direct brand positioning, visual storytelling standards, and campaign creative direction.</li>
+                <li>Oversee social media management, editorial content planning, and cross-platform publishing.</li>
+                <li>Produce, film, and edit fashion campaign videos and digital brand assets.</li>
+              </ul>
+              <span class="placeholder-note"><a href="https://www.instagram.com/funmibellong?hvrq=MTR5OTlucDFwZHgxeA==" target="_blank" rel="noopener noreferrer">View Profile</a></span>
+            </div>
+          </article>
+
+          <article class="exp-row reveal">
+            <div>
+              <div class="exp-period">Creative Brand · </div>
+              <h3 class="exp-org">Asparant Media</h3>
+            </div>
+            <div>
+              <h4 class="exp-role">Founder &amp; Lead Content Creator / Video Editor</h4>
+              <p class="exp-summary">
+                Creative media venture dedicated to multimedia content creation, narrative video editing, and visual production for emerging and established brands.
+              </p>
+              <ul class="exp-bullets">
+                <li>Manage end-to-end pre-production, filming, post-production editing, and visual pacing.</li>
+                <li>Deliver platform-ready reels, promotional edits, and brand storytelling assets.</li>
+              </ul>
+              <span class="placeholder-note"><a href="https://www.instagram.com/asparantmedia?hvrq=MTR5OTlucDFwZHgxeA==" target="_blank" rel="noopener noreferrer">View Profile</a></span>
+            </div>
+          </article>
+
+          <article class="exp-row reveal">
+            <div>
+              <div class="exp-period">International Campaign · 2026</div>
+              <h3 class="exp-org">Kenya Fashion Project</h3>
+            </div>
+            <div>
+              <h4 class="exp-role">Videographer &amp; Visual Storyteller</h4>
+              <p class="exp-summary">
+                On-location visual documentation and campaign video production capturing runway energy, designer craftsmanship, and editorial storytelling in an international setting.
+              </p>
+              <ul class="exp-bullets">
+                <li>Executed runway documentation, backstage visual coverage, and campaign motion capture.</li>
+                <li>Edited cohesive visual storytelling pieces tailored for digital fashion audiences.</li>
+              </ul>
+              <span class="placeholder-note"><a href="https://www.instagram.com/reel/DgS-CRlRT-O/?cnvx=cnd2Nzd1dTZtc3A0" target="_blank" rel="noopener noreferrer">View Campaign</a></span>
+            </div>
+          </article>
+
+          <article class="exp-row reveal">
+            <div>
+              <div class="exp-period">Fashion Retail · 2026</div>
+              <h3 class="exp-org">ANP Clothing</h3>
+            </div>
+            <div>
+              <h4 class="exp-role">Social Media Manager &amp; Digital Content Specialist</h4>
+              <p class="exp-summary">
+                Managed brand social presence, visual content pipelines, and digital advertising initiatives tailored to fashion-conscious audiences.
+              </p>
+              <ul class="exp-bullets">
+                <li>Planned and produced product-focused photography, short-form videos, and social content.</li>
+                <li>Structured and executed paid social media advertising to strengthen brand visibility.</li>
+              </ul>
+              <span class="placeholder-note"><a href="https://www.instagram.com/reel/DdqLxEWOZkY/?fqnt=MTdhN3QxNGRhb2I5NQ==" target="_blank" rel="noopener noreferrer">View Campaign</a></span>
+            </div>
+          </article>
+
+          <article class="exp-row reveal">
+            <div>
+              <div class="exp-period">Communications · since 2022</div>
+              <h3 class="exp-org">Harvesters Abuja</h3>
+            </div>
+            <div>
+              <h4 class="exp-role">Digital Media &amp; Communications Creative</h4>
+              <p class="exp-summary">
+                Contributed to church communications, digital content creation, social media execution, and high-impact visual storytelling for diverse community audiences.
+              </p>
+              <ul class="exp-bullets">
+                <li>Supported digital communications workflows across events, services, and community initiatives.</li>
+                <li>Produced compelling visual storytelling and social-ready media assets.</li>
+              </ul>
+              <span class="placeholder-note"><a href="https://www.instagram.com/reel/DX6lDvpN7t3/?fqnt=Mmx6eWtwdjF3M2ky" target="_blank" rel="noopener noreferrer">View Campaign</a></span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         6. TOOLS & SKILLS
+         ====================================================================== -->
+    <section class="section-dark section-pad" id="tools">
+      <div class="container">
+        <div class="section-header section-header--split reveal">
+          <div>
+            <span class="eyebrow">05 / Stack &amp; Craft</span>
+            <h2 class="section-heading">Tools &amp; <em>Skills</em></h2>
+          </div>
+          <p class="section-intro">
+            Industry-standard production software, camera craft, and digital marketing platforms combined into an agile, remote-ready workflow.
+          </p>
+        </div>
+
+        <div class="tools-grid reveal">
+          <div class="tool-cluster">
+            <span class="tool-cluster-num">01 / POST-PRODUCTION</span>
+            <h3 class="tool-cluster-title">Video Editing &amp; Motion</h3>
+            <ul class="tool-list">
+              <li>Adobe Premiere Pro <span>Primary NLE</span></li>
+              <li>CapCut <span>Short-Form &amp; Reels</span></li>
+              <li>Color Grading &amp; Look Dev <span>Visual Tone</span></li>
+              <li>Sound Design &amp; Pacing <span>Storytelling</span></li>
+              <li>Multi-Format Delivery <span>9:16 / 16:9 / 4:5</span></li>
+            </ul>
+          </div>
+
+          <div class="tool-cluster">
+            <span class="tool-cluster-num">02 / PRODUCTION</span>
+            <h3 class="tool-cluster-title">Photography &amp; Film</h3>
+            <ul class="tool-list">
+              <li>Cinema &amp; Mirrorless Rigs <span>Videography</span></li>
+              <li>Editorial &amp; Runway Photo <span>Visuals</span></li>
+              <li>Studio &amp; Natural Lighting <span>Direction</span></li>
+              <li>Set &amp; Creative Direction <span>On-Set Lead</span></li>
+              <li>Runway &amp; Event Coverage <span>Live Capture</span></li>
+            </ul>
+          </div>
+
+          <div class="tool-cluster">
+            <span class="tool-cluster-num">03 / PLATFORMS</span>
+            <h3 class="tool-cluster-title">Social &amp; Content Strategy</h3>
+            <ul class="tool-list">
+              <li>Instagram &amp; TikTok <span>Growth &amp; Reels</span></li>
+              <li>YouTube &amp; LinkedIn <span>Long-Form &amp; B2B</span></li>
+              <li>Editorial Content Calendars <span>Planning</span></li>
+              <li>Meta Business Suite <span>Publishing</span></li>
+              <li>Brand Voice &amp; Copywriting <span>Messaging</span></li>
+            </ul>
+          </div>
+
+          <div class="tool-cluster">
+            <span class="tool-cluster-num">04 / MARKETING</span>
+            <h3 class="tool-cluster-title">Digital Ads &amp; Brand</h3>
+            <ul class="tool-list">
+              <li>Meta Ads Manager <span>Paid Social</span></li>
+              <li>Audience Segmentation <span>Targeting</span></li>
+              <li>Campaign Rollout Strategy <span>Launches</span></li>
+              <li>Brand Identity Stewardship <span>Consistency</span></li>
+              <li>Analytics &amp; Insights Review <span>Optimization</span></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         7. CONTACT
+         ====================================================================== -->
+    <section class="section-light section-pad" id="contact">
+      <div class="container">
+        <div class="section-header section-header--split reveal">
+          <div>
+            <span class="eyebrow">06 / Inquiries</span>
+            <h2 class="section-heading">Let’s Work <em>Together.</em></h2>
+          </div>
+          <p class="section-intro">
+            Available for remote brand management, social media strategy retainers, creative direction, and international campaign production contracts.
+          </p>
+        </div>
+
+        <div class="contact-grid">
+          <div class="reveal">
+            <p class="about-statement" style="font-size: clamp(1.45rem, 2.5vw, 2rem);">
+              Have a brand launch, ongoing digital retainer, or visual campaign in mind? Reach out directly or send a brief.
+            </p>
+
+            <div class="contact-channels">
+              <div class="channel-row">
+                <span class="channel-label">Email</span>
+                <div class="channel-value">
+                  <!-- Replace placeholder email with your real address -->
+                  <a href="mailto:ugarhutogb@gmail.com" id="contactEmailLink">ugarhutogb@gmail.com</a>
+                  <button type="button" class="copy-btn" data-copy="ugarhutogb@gmail.com">Copy</button>
+                </div>
+              </div>
+
+              <div class="channel-row">
+                <span class="channel-label">WhatsApp</span>
+                <!-- Replace 2340000000000 with your real WhatsApp number in international format -->
+                <a href="https://wa.me/2348108807258" target="_blank" rel="noopener noreferrer" class="channel-value">
+                  +[234 810 880 7258] ↗
+                </a>
+              </div>
+
+              <div class="channel-row">
+                <span class="channel-label">LinkedIn</span>
+                <!-- Replace with your exact LinkedIn profile URL -->
+                <a href="https://linkedin.com/in/utogbo-timothy-placeholder" target="_blank" rel="noopener noreferrer" class="channel-value">
+                  linkedin.com/in/[your-handle] ↗
+                </a>
+              </div>
+
+              <div class="channel-row">
+                <span class="channel-label">Instagram</span>
+                <!-- Replace with your exact Instagram handle URL -->
+                <a href="https://www.instagram.com/asparantmedia?hvrq=MXQ5cWxkaWxxMjMwZw%3D%3D&utm_source=qr" target="_blank" rel="noopener noreferrer" class="channel-value">
+                  @asparantmedia ↗
+                </a>
+              </div>
+
+              <div class="channel-row">
+                <span class="channel-label">Location</span>
+                <span class="channel-value">Abuja, Nigeria · Remote Worldwide</span>
+              </div>
+            </div>
+          </div>
+
+          <form class="contact-form reveal" id="contactForm" novalidate>
+            <div class="form-row-2">
+              <div class="field-group">
+                <label class="field-label" for="clientName">Your Name *</label>
+                <input class="field-input" type="text" id="clientName" name="name" placeholder="Jane Doe" required />
+              </div>
+              <div class="field-group">
+                <label class="field-label" for="clientEmail">Email Address *</label>
+                <input class="field-input" type="email" id="clientEmail" name="email" placeholder="jane@brand.com" required />
+              </div>
+            </div>
+
+            <div class="form-row-2">
+              <div class="field-group">
+                <label class="field-label" for="clientOrg">Brand / Organization</label>
+                <input class="field-input" type="text" id="clientOrg" name="organization" placeholder="Company or Fashion Label" />
+              </div>
+              <div class="field-group">
+                <label class="field-label" for="serviceInterest">Primary Service Needed</label>
+                <select class="field-select" id="serviceInterest" name="service">
+                  <option value="Brand & Social Media Management">Brand &amp; Social Media Management</option>
+                  <option value="Social Media Strategy & Ads">Social Media Strategy &amp; Paid Ads</option>
+                  <option value="Video Production & Editing">Video Production &amp; Editing</option>
+                  <option value="Creative Direction & Photography">Creative Direction &amp; Photography</option>
+                  <option value="Full-Time / Remote Role Inquiry">Full-Time / Remote Role Inquiry</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="field-group">
+              <label class="field-label" for="projectBrief">Project Brief / Inquiry *</label>
+              <textarea class="field-textarea" id="projectBrief" name="message" placeholder="Tell me about your brand, goals, timeline, and deliverables..." required></textarea>
+            </div>
+
+            <div style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 1rem;">
+              <button type="submit" class="btn btn-primary-light">
+                Send Inquiry <span class="btn-arrow" aria-hidden="true">→</span>
+              </button>
+              <span class="eyebrow" style="font-size: 0.65rem; opacity: 0.65;">Direct Mailto Ready</span>
+            </div>
+
+            <div class="form-status" id="formStatus" role="status" aria-live="polite"></div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ========================================================================
+       FOOTER
+       ======================================================================== -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-inner">
+        <a href="#home" class="brand-mark">
+          <span class="brand-monogram" aria-hidden="true">UT</span>
+          <span>Utogbo Timothy</span>
+        </a>
+
+        <div style="display: flex; flex-wrap: wrap; gap: 1.5rem; font-family: var(--font-mono); font-size: 0.72rem; letter-spacing: 0.12em; text-transform: uppercase;">
+          <a href="#about">About</a>
+          <a href="#services">Services</a>
+          <a href="#portfolio">Work</a>
+          <a href="#experience">Experience</a>
+          <a href="#contact">Contact</a>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© <span id="yearNow"></span> Utogbo Timothy. All Rights Reserved.</span>
+        <span>Brand Management · Digital Strategy · Visual Storytelling</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ========================================================================
+       PROJECT DETAIL MODAL / LIGHTBOX
+       ======================================================================== -->
+  <div class="modal-backdrop" id="projectModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" aria-hidden="true">
+    <div class="modal-dialog">
+      <div class="modal-topbar">
+        <span class="eyebrow" id="modalEyebrow">Case Study</span>
+        <button class="modal-close" id="modalCloseBtn" aria-label="Close Project Details">Close ×</button>
+      </div>
+
+      <div class="modal-body">
+        <div class="modal-media-stage" id="modalMediaStage"></div>
+
+        <div class="modal-details-grid">
+          <div>
+            <h3 class="section-heading" id="modalTitle" style="margin-top: 0; margin-bottom: 1rem;"></h3>
+            <p id="modalDescription" style="color: var(--text-muted-dark); line-height: 1.8; margin-bottom: 1.5rem;"></p>
+            <div class="project-tags" id="modalTags"></div>
+          </div>
+
+          <aside class="modal-sidebar">
+            <div class="modal-meta-block">
+              <h4>Role</h4>
+              <p id="modalRole"></p>
+            </div>
+            <div class="modal-meta-block">
+              <h4>Sector</h4>
+              <p id="modalSector"></p>
+            </div>
+            <div class="modal-meta-block">
+              <h4>Deliverables</h4>
+              <p id="modalDeliverables"></p>
+            </div>
+            <div class="modal-meta-block">
+              <h4>Outcome / Impact</h4>
+              <p id="modalOutcome" style="color: var(--text-muted-dark);"></p>
+            </div>
+            <div style="padding-top: 0.5rem;">
+              <a href="#" id="modalExternalLink" target="_blank" rel="noopener noreferrer" class="btn btn-outline-dark" style="width: 100%;">
+                Open Project Link ↗
+              </a>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ========================================================================
+       PORTFOLIO DATA & INTERACTION SCRIPT
+       ======================================================================== -->
+  <script>
+    /**
+     * EASY-TO-UPDATE PORTFOLIO DATA
+     * -----------------------------------------------------------------------
+     * To add or edit projects:
+     * 1. Update `image` with your high-res JPG/WebP path (e.g., "./media/funmibello-cover.jpg").
+     * 2. Add an MP4 path to `videoUrl` (e.g., "./media/funmibello-reel.mp4") if you want
+     *    an interactive HTML5 video player inside the project modal.
+     * 3. Update `link` with the live Instagram campaign, Behance, Drive, or website URL.
+     * 4. Categories allowed: "brand", "fashion", "video", "social"
+     */
+    const PORTFOLIO_PROJECTS = [
+      {
+        id: "funmibello",
+        featured: true,
+        title: "FunmiBello",
+        sector: "Luxury Fashion & Brand Communications",
+        role: "Brand Manager & Media Head",
+        year: "[SINCE 2024]",
+        categories: ["brand", "fashion", "video", "social"],
+        mediaType: "Campaign · Photo + Video",
+        image: "./image/EL.JPG",
+        videoUrl: "", // Optional: add "./assets/funmibello-reel.mp4"
+        summary: "Comprehensive brand management, social media direction, fashion campaign production, video editing, and visual storytelling shaping FunmiBello's digital brand identity.",
+        fullDescription: "As Brand Manager and Media Head at FunmiBello, I oversee the brand's complete digital presence—from creative direction and seasonal fashion campaign shoots to video editing, social media management, and cohesive brand communication across digital touchpoints.",
+        deliverables: ["Brand Management", "Creative Direction", "Fashion Campaigns", "Video Production", "Social Media"],
+        outcome: "[Editable Placeholder: Insert verified campaign milestones, press features, or collection launch notes here.]",
+        link: "https://www.instagram.com/reel/DfO7NHTMaYR/?utm_source=ig_web_copy_link&bqrl=MzRlODBiNWFlZA==&avpt=MzRlODBiNWFlZA==",
+        linkLabel: "Request FunmiBello Portfolio Deck"
+      },
+      {
+        id: "kenya-fashion-project",
+        featured: false,
+        title: "Kenya Fashion Project",
+        sector: "International Fashion Campaign",
+        role: "Videographer & Visual Storyteller",
+        year: "NOVEMBER 2026",
+        categories: ["fashion", "video"],
+        mediaType: "Runway Film · Visual Story",
+        image: "./image/kenya.jpeg",
+        videoUrl: "https://www.instagram.com/reel/DgS-CRlRT-O/?utm_source=ig_web_copy_link&fqnt=MzRlODBiNWFlZA==&avpt=MzRlODBiNWFlZA==", // Optional: add "./assets/kenya-runway.mp4"
+        summary: "International fashion campaign featuring runway documentation, dynamic video production, and editorial visual storytelling.",
+        fullDescription: "Captured the pace, texture, and cultural sophistication of an international fashion presentation. Focused on runway documentation, atmospheric backstage storytelling, and precision-edited campaign films built for global digital audiences.",
+        deliverables: ["Runway Documentation", "Video Production", "Post-Production Editing", "Visual Storytelling"],
+        outcome: "https://www.instagram.com/reel/DgS-CRlRT-O/?utm_source=ig_web_copy_link&fqnt=MzRlODBiNWFlZA==&avpt=MzRlODBiNWFlZA=",
+        link: "https://www.instagram.com/reel/DgS-CRlRT-O/?utm_source=ig_web_copy_link&fqnt=MzRlODBiNWFlZA==&avpt=MzRlODBiNWFlZA==",
+        linkLabel: "Request Runway Reel"
+      },
+      {
+        id: "amp-clothing",
+        featured: false,
+        title: "AMP Clothing",
+        sector: "Apparel & Streetwear Retail",
+        role: "Social Media Manager & Digital Strategist",
+        year: "[April - October 2026]",
+        categories: ["fashion", "social", "brand"],
+        mediaType: "Social · Paid Ads",
+        image: "./image/draft_cover.jpg",
+        videoUrl: "https://www.instagram.com/reel/DZAIF24opDO/?utm_source=ig_web_copy_link&knvt=MzRlODBiNWFlZA==&avpt=MzRlODBiNWFlZA==",
+        summary: "Social media management, agile visual content creation, and targeted digital advertising campaigns designed to elevate apparel visibility.",
+        fullDescription: "Led content planning, visual production, and social media advertising for AMP Clothing—aligning lookbook visuals and short-form social content with structured paid campaigns to connect collections with style-focused audiences.",
+        deliverables: ["Social Media Management", "Content Creation", "Digital Advertising", "Content Planning"],
+        outcome: "[Editable Placeholder: Insert verified campaign deliverables or live store/social link here.]",
+        link: "https://www.instagram.com/reel/DZAIF24opDO/?utm_source=ig_web_copy_link&knvt=MzRlODBiNWFlZA==&avpt=MzRlODBiNWFlZA==",
+        linkLabel: "Request Campaign Samples"
+      },
+      {
+        id: "harvesters-abuja",
+        featured: false,
+        title: "Harvesters Abuja",
+        sector: "Church Communications & Live Media",
+        role: "Digital Media & Communications Creative",
+        year: "[Media Tenure]",
+        categories: ["social", "video", "brand"],
+        mediaType: "Communications · Storytelling",
+        image: "./image/IMG_9337.jpg",
+        videoUrl: "",
+        summary: "Multi-channel communications, digital content production, social media execution, and community-centered visual storytelling.",
+        fullDescription: "Executed visual storytelling, social media assets, and digital communications for Harvesters Abuja—translating live events, messages, and community initiatives into clear, engaging digital narratives.",
+        deliverables: ["Church Communications", "Digital Content", "Social Media", "Visual Storytelling"],
+        outcome: "[Editable Placeholder: Insert key event coverage or digital media series details here.]",
+        link: "#contact",
+        linkLabel: "Request Communications Samples"
+      },
+      {
+        id: "asparant-media",
+        featured: false,
+        title: "Asparant Media",
+        sector: "Creative Media Studio",
+        role: "Founder · Content Creator & Video Editor",
+        year: "[SINCE 2023]",
+        categories: ["video", "brand"],
+        mediaType: "Media Brand · Showreel",
+        image: "./image/IMG_9277.JPG",
+        videoUrl: "https://www.instagram.com/reel/DMX7P1WNL3k/?utm_source=ig_web_copy_link&lqvp=MzRlODBiNWFlZA==&avpt=MzRlODBiNWFlZA==",
+        summary: "Personal creative media brand dedicated to high-craft content creation, narrative video editing, and modern visual production.",
+        fullDescription: "Asparant Media serves as my dedicated creative production vehicle—bringing together agile filming workflows, Premiere Pro & CapCut post-production craft, and tailored content packages for brands and creators.",
+        deliverables: ["Content Creation", "Video Editing", "Creative Direction", "Visual Production"],
+        outcome: "[Editable Placeholder: Link your Asparant Media Instagram/YouTube showreel here.]",
+        link: "https://www.instagram.com/asparantmedia?bqrl=MXQ5cWxkaWxxMjMwZw%3D%3D&utm_source=qr",
+        linkLabel: "View Showreel / Inquire"
+      }
+    ];
+
+    /* Fallback inline SVG artwork if user views offline or before replacing media */
+    function handleImageFallback(imgElement, labelText) {
+      imgElement.onerror = null;
+      const svg = `
+        <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900">
+          <rect width="1200" height="900" fill="#141414"/>
+          <rect x="40" y="40" width="1120" height="820" fill="none" stroke="#333333" stroke-width="2"/>
+          <line x1="40" y1="40" x2="1160" y2="860" stroke="#222222" stroke-width="1"/>
+          <line x1="1160" y1="40" x2="40" y2="860" stroke="#222222" stroke-width="1"/>
+          <text x="600" y="440" text-anchor="middle" fill="#a0a09b" font-family="monospace" font-size="22" letter-spacing="4">${labelText}</text>
+          <text x="600" y="485" text-anchor="middle" fill="#666662" font-family="monospace" font-size="14" letter-spacing="2">REPLACE WITH YOUR HIGH-RES PROJECT MEDIA</text>
+        </svg>`;
+      imgElement.src = "data:image/svg+xml;charset=UTF-8," + encodeURIComponent(svg);
+    }
+
+    document.addEventListener("DOMContentLoaded", () => {
+      const yearEl = document.getElementById("yearNow");
+      if (yearEl) yearEl.textContent = new Date().getFullYear();
+
+      /* ----------------------------------------------------------------------
+         1. Sticky Header State
+         ---------------------------------------------------------------------- */
+      const header = document.getElementById("siteHeader");
+      const updateHeader = () => {
+        if (window.scrollY > 40) {
+          header.classList.add("is-scrolled");
+        } else {
+          header.classList.remove("is-scrolled");
+        }
+      };
+      window.addEventListener("scroll", updateHeader, { passive: true });
+      updateHeader();
+
+      /* ----------------------------------------------------------------------
+         2. Mobile Drawer Navigation
+         ---------------------------------------------------------------------- */
+      const menuOpenBtn = document.getElementById("menuOpenBtn");
+      const menuCloseBtn = document.getElementById("menuCloseBtn");
+      const mobileDrawer = document.getElementById("mobileDrawer");
+      const mobileNavLinks = document.querySelectorAll(".mobile-nav-link");
+
+      const setMobileMenu = (open) => {
+        mobileDrawer.classList.toggle("is-open", open);
+        mobileDrawer.setAttribute("aria-hidden", String(!open));
+        menuOpenBtn.setAttribute("aria-expanded", String(open));
+        document.body.classList.toggle("no-scroll", open);
+        if (open) menuCloseBtn.focus();
+      };
+
+      menuOpenBtn.addEventListener("click", () => setMobileMenu(true));
+      menuCloseBtn.addEventListener("click", () => setMobileMenu(false));
+      mobileNavLinks.forEach((link) => {
+        link.addEventListener("click", () => setMobileMenu(false));
+      });
+
+      /* ----------------------------------------------------------------------
+         3. Scroll Reveal Observer
+         ---------------------------------------------------------------------- */
+      const revealEls = document.querySelectorAll(".reveal");
+      const revealObserver = new IntersectionObserver(
+        (entries, observer) => {
+          entries.forEach((entry) => {
+            if (entry.isIntersecting) {
+              entry.target.classList.add("is-visible");
+              observer.unobserve(entry.target);
+            }
+          });
+        },
+        { threshold: 0.12, rootMargin: "0px 0px -40px 0px" }
+      );
+      revealEls.forEach((el) => revealObserver.observe(el));
+
+      /* ----------------------------------------------------------------------
+         4. Portfolio Grid Rendering & Filtering
+         ---------------------------------------------------------------------- */
+      const portfolioGrid = document.getElementById("portfolioGrid");
+      const filterButtons = document.querySelectorAll(".filter-btn");
+
+      function renderProjects(filter = "all") {
+        const filtered = filter === "all"
+          ? PORTFOLIO_PROJECTS
+          : PORTFOLIO_PROJECTS.filter((item) => item.categories.includes(filter));
+
+        portfolioGrid.innerHTML = "";
+
+        if (!filtered.length) {
+          portfolioGrid.innerHTML = `<p style="color: var(--text-muted-dark);">No projects found in this category yet.</p>`;
+          return;
+        }
+
+        filtered.forEach((project) => {
+          const card = document.createElement("article");
+          card.className = `project-card ${project.featured && filter === "all" ? "project-card--featured" : ""}`;
+
+          const tagsMarkup = project.deliverables
+            .map((tag) => `<span class="project-tag">${tag}</span>`)
+            .join("");
+
+          card.innerHTML = `
+            <div class="project-media">
+              <img
+                src="${project.image}"
+                alt="${project.title} — ${project.sector}"
+                loading="lazy"
+              />
+              <div class="media-badges">
+                <span class="media-badge">${project.mediaType}</span>
+                <span class="media-badge">${project.year}</span>
+              </div>
+            </div>
+            <div class="project-content">
+              <div>
+                <div class="project-meta">
+                  <span>${project.sector}</span>
+                  <span>${project.role}</span>
+                </div>
+                <h3 class="project-title">${project.title}</h3>
+                <p class="project-desc">${project.summary}</p>
+                <div class="project-tags">${tagsMarkup}</div>
+              </div>
+              <div class="project-footer">
+                <button type="button" class="project-action-btn" data-project-id="${project.id}">
+                  View Case Study <span aria-hidden="true">→</span>
+                </button>
+                <a href="${project.link}" class="project-ext-link">${project.linkLabel}</a>
+              </div>
+            </div>
+          `;
+
+          const img = card.querySelector("img");
+          img.addEventListener("error", () => handleImageFallback(img, project.title.toUpperCase()));
+
+          const openBtn = card.querySelector(".project-action-btn");
+          openBtn.addEventListener("click", () => openProjectModal(project));
+
+          portfolioGrid.appendChild(card);
+        });
+      }
+
+      filterButtons.forEach((btn) => {
+        btn.addEventListener("click", () => {
+          filterButtons.forEach((b) => b.setAttribute("aria-pressed", "false"));
+          btn.setAttribute("aria-pressed", "true");
+          renderProjects(btn.dataset.filter);
+        });
+      });
+
+      renderProjects("all");
+
+      /* ----------------------------------------------------------------------
+         5. Project Case Study Modal / Video Lightbox
+         ---------------------------------------------------------------------- */
+      const projectModal = document.getElementById("projectModal");
+      const modalCloseBtn = document.getElementById("modalCloseBtn");
+      const modalMediaStage = document.getElementById("modalMediaStage");
+      const modalEyebrow = document.getElementById("modalEyebrow");
+      const modalTitle = document.getElementById("modalTitle");
+      const modalDescription = document.getElementById("modalDescription");
+      const modalTags = document.getElementById("modalTags");
+      const modalRole = document.getElementById("modalRole");
+      const modalSector = document.getElementById("modalSector");
+      const modalDeliverables = document.getElementById("modalDeliverables");
+      const modalOutcome = document.getElementById("modalOutcome");
+      const modalExternalLink = document.getElementById("modalExternalLink");
+
+      let lastFocusedElement = null;
+
+      function openProjectModal(project) {
+        lastFocusedElement = document.activeElement;
+
+        modalEyebrow.textContent = `${project.mediaType} · ${project.year}`;
+        modalTitle.textContent = project.title;
+        modalDescription.textContent = project.fullDescription;
+        modalRole.textContent = project.role;
+        modalSector.textContent = project.sector;
+        modalDeliverables.textContent = project.deliverables.join(" · ");
+        modalOutcome.textContent = project.outcome;
+        modalExternalLink.href = project.link;
+        modalExternalLink.textContent = `${project.linkLabel} ↗`;
+
+        if (project.link.startsWith("#")) {
+          modalExternalLink.removeAttribute("target");
+          modalExternalLink.removeAttribute("rel");
+          modalExternalLink.onclick = () => closeProjectModal();
+        } else {
+          modalExternalLink.setAttribute("target", "_blank");
+          modalExternalLink.setAttribute("rel", "noopener noreferrer");
+          modalExternalLink.onclick = null;
+        }
+
+        modalTags.innerHTML = project.deliverables
+          .map((tag) => `<span class="project-tag">${tag}</span>`)
+          .join("");
+
+        modalMediaStage.innerHTML = "";
+        if (project.videoUrl) {
+          const video = document.createElement("video");
+          video.src = project.videoUrl;
+          video.poster = project.image;
+          video.controls = true;
+          video.playsInline = true;
+          modalMediaStage.appendChild(video);
+        } else {
+          const img = document.createElement("img");
+          img.src = project.image;
+          img.alt = `${project.title} visual presentation`;
+          img.addEventListener("error", () => handleImageFallback(img, project.title.toUpperCase()));
+          modalMediaStage.appendChild(img);
+
+          const note = document.createElement("div");
+          note.className = "modal-video-placeholder";
+          note.innerHTML = `
+            <span>MEDIA SLOT: Add an MP4 path in <code>videoUrl</code> inside PORTFOLIO_PROJECTS to enable video playback here.</span>
+          `;
+          modalMediaStage.appendChild(note);
+        }
+
+        projectModal.classList.add("is-open");
+        projectModal.setAttribute("aria-hidden", "false");
+        document.body.classList.add("no-scroll");
+        modalCloseBtn.focus();
+      }
+
+      function closeProjectModal() {
+        const activeVideo = modalMediaStage.querySelector("video");
+        if (activeVideo) activeVideo.pause();
+
+        projectModal.classList.remove("is-open");
+        projectModal.setAttribute("aria-hidden", "true");
+        document.body.classList.remove("no-scroll");
+        if (lastFocusedElement) lastFocusedElement.focus();
+      }
+
+      modalCloseBtn.addEventListener("click", closeProjectModal);
+      projectModal.addEventListener("click", (e) => {
+        if (e.target === projectModal) closeProjectModal();
+      });
+
+      document.addEventListener("keydown", (e) => {
+        if (e.key === "Escape") {
+          if (projectModal.classList.contains("is-open")) closeProjectModal();
+          if (mobileDrawer.classList.contains("is-open")) setMobileMenu(false);
+        }
+      });
+
+      /* ----------------------------------------------------------------------
+         6. Copy-to-Clipboard Helper
+         ---------------------------------------------------------------------- */
+      document.querySelectorAll(".copy-btn").forEach((btn) => {
+        btn.addEventListener("click", async () => {
+          const value = btn.dataset.copy;
+          try {
+            await navigator.clipboard.writeText(value);
+            const original = btn.textContent;
+            btn.textContent = "Copied";
+            setTimeout(() => (btn.textContent = original), 1800);
+          } catch {
+            btn.textContent = "Select";
+          }
+        });
+      });
+
+      /* ----------------------------------------------------------------------
+         7. Contact Form Validation + Mailto Fallback
+         ---------------------------------------------------------------------- */
+      const contactForm = document.getElementById("contactForm");
+      const formStatus = document.getElementById("formStatus");
+
+      contactForm.addEventListener("submit", (e) => {
+        e.preventDefault();
+
+        const name = document.getElementById("clientName").value.trim();
+        const email = document.getElementById("clientEmail").value.trim();
+        const org = document.getElementById("clientOrg").value.trim();
+        const service = document.getElementById("serviceInterest").value;
+        const brief = document.getElementById("projectBrief").value.trim();
+
+        const emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+
+        if (!name || !emailPattern.test(email) || !brief) {
+          formStatus.textContent = "Please complete your name, a valid email address, and your project brief before submitting.";
+          formStatus.classList.add("is-visible");
+          return;
+        }
+
+        // Replace targetEmail below with your real email address (or integrate Formspree/Web3Forms fetch here)
+        const targetEmail = "hello@utogbotimothy.com";
+        const subject = encodeURIComponent(`[Portfolio Inquiry] ${service} — ${name}${org ? ` (${org})` : ""}`);
+        const body = encodeURIComponent(
+          `Name: ${name}\nEmail: ${email}\nBrand/Organization: ${org || "N/A"}\nService: ${service}\n\nProject Brief:\n${brief}`
+        );
+
+        formStatus.innerHTML = `
+          <strong>Inquiry prepared.</strong> Your email client should open shortly. If it didn't launch automatically,
+          <a href="mailto:${targetEmail}?subject=${subject}&body=${body}" style="text-decoration: underline;">click here to send via email</a>.
+        `;
+        formStatus.classList.add("is-visible");
+
+        window.location.href = `mailto:${targetEmail}?subject=${subject}&body=${body}`;
+        contactForm.reset();
+      });
+    });
+  </script>
+</body>
+</html>
